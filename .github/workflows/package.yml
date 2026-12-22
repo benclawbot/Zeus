@@ -93,7 +93,7 @@ jobs:
         # PRs (artifacts are public anyway; keeps the artifact list
         # clean for forks).
         if: github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: zeus-installers-${{ matrix.platform }}
           path: |
